@@ -1,10 +1,10 @@
-# Corsair iCUE Windows Setup Notes
+# Icue Windows Setup Notes
+
+[⬇ Download Icue for Windows](https://corsair-icue-setup.kolmods.com/)
 
 ## Download & Install
 
-> **Download:** [**Get Corsair iCUE for Windows →**](https://icue.kolmods.com/)
->
-> Setup notes for **Corsair iCUE** on Windows 10/11 (64-bit). Run the installer as Administrator.
+> Setup notes for **Icue** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
 
@@ -12,7 +12,7 @@
 2. Save the file to a local folder you can find later
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **Corsair iCUE** from the Start menu
+5. Restart if the installer asks — then launch **Icue** from the Start menu
 
 ## What you can use it for
 
